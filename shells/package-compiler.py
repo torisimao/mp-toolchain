@@ -3,7 +3,7 @@ import shutil
 import zipfile
 from zipfile import ZipFile
 
-version = "v2.4"
+version = "v2.5"
 Type = "compiler"
 
 def remove_file(file_path) :
