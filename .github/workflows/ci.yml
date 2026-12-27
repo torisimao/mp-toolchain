@@ -131,6 +131,13 @@ jobs:
               Write-Host $_.FullName
             }
 
+      - name: Check exe existence and Defender logs
+        shell: pwsh
+        run: |
+          Write-Host "Current Dir: $(Get-Location)"
+          Write-Host "Workspace: $env:GITHUB_WORKSPACE"
+          Get-ChildItem -Path $env:GITHUB_WORKSPACE -Recurse -Filter "*.exe" | Select-Object FullName, Length
+          Get-MpThreatDetection
 
 
       # ----------------------------------------
