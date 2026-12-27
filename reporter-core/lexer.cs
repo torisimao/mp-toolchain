@@ -87,7 +87,7 @@ namespace Prorigh.Reporter
             if (_current is '\0') return new Token(TokenType.EOF, "");
 
             else if (char.IsDigit(_current)) return ReadNumberOrDecimal();
-            else if (char.IsLetter(_current) || _current is '_') return ReadIdentifierOrKeyword();
+            else if (_current is not 'ー' && (char.IsLetter(_current) || _current is '_')) return ReadIdentifierOrKeyword();
             else if (_current is '\'') return ReadChar();
             else if (_current is '\"') return ReadString();
             else return ReadSymbol();
