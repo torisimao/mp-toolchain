@@ -9,7 +9,7 @@
     <AssemblyName>mpcom</AssemblyName>
     <Configurations>Debug;Release;AOT</Configurations>
     <Platforms>AnyCPU;x64;ARM64;x86;ARM32</Platforms>
-    <Copyright>Copyright (c) Torisima</Copyright>
+    <Copyright>Copyright (c) Torisimao</Copyright>
   </PropertyGroup>
 
   <ItemGroup>
