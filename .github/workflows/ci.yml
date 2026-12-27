@@ -73,7 +73,7 @@ jobs:
       matrix:
         include:
           - name: windows-x64
-            runner: windows-latest
+            runner: windows-2022
             rid: win-x64
 
           - name: linux-x64
