@@ -7,7 +7,7 @@
     <AssemblyTitle>mpex</AssemblyTitle>
     <AssemblyName>mpex</AssemblyName>
     <Configurations>Debug;Release</Configurations>
-    <Copyright>Copyright (c) Torisima</Copyright>
+    <Copyright>Copyright (c) Torisimao</Copyright>
   </PropertyGroup>
 
   <ItemGroup>
