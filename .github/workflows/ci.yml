@@ -50,6 +50,13 @@ jobs:
           Write-Host "=== Searching compiler.exe in publish output ==="
           Get-ChildItem -Path . -Recurse -Filter "compiler.exe" | Select-Object FullName, Length
           Get-MpThreatDetection
+
+      - name: Verify compiler.x64 before zipping
+        shell: pwsh
+        run: |
+          Write-Host "=== Searching compiler.x64 in publish output ==="
+          Get-ChildItem -Path . -Recurse -Filter "compiler.x64" | Select-Object FullName, Length
+          Get-MpThreatDetection
           
       # ----------------------------------------
       # Package
