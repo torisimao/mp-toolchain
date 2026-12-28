@@ -52,6 +52,13 @@ jobs:
         run: |
           python shells/package-compiler.py
 
+      - name: Verify compiler.exe before zipping
+        shell: pwsh
+        run: |
+          Write-Host "=== Searching compiler.exe in publish output ==="
+          Get-ChildItem -Path . -Recurse -Filter "compiler.exe" | Select-Object FullName, Length
+          Get-MpThreatDetection
+
       # ----------------------------------------
       # Upload build artifacts
       # ----------------------------------------
