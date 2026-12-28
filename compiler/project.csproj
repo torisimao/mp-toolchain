@@ -19,10 +19,12 @@
   <ItemGroup>
     <None Include="../LICENSE">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  <CopyToPublishDirectory>Always</CopyToPublishDirectory>
       <TargetPath>LICENSE</TargetPath>
     </None>
     <None Include="../.github/workflows/release-compiler-ThirdPartyNotices.txt">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  <CopyToPublishDirectory>Always</CopyToPublishDirectory>
       <TargetPath>ThirdPartyNotices.txt</TargetPath>
     </None>
   </ItemGroup>
