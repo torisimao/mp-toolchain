@@ -15,6 +15,7 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
       <CopyToPublishDirectory>Always</CopyToPublishDirectory>
       <TargetPath>exclude/compiler.exe</TargetPath>
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
     </None>
 
     <None Include="../third-party/fasm2/compiler">
